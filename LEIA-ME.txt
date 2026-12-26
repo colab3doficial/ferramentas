@@ -1,0 +1,23 @@
+APP DE NAVEGADOR DA COLAB (COLAB FERRAMENTAS DE IMPRESSÃO)
+
+O que tem nesta pasta (é só subir tudo, do jeito que está, para a hospedagem):
+- index.html ............ o site completo (mesmo conteúdo do Colab.html)
+- manifest.webmanifest .. nome, cores e ícones do app
+- sw.js ................. deixa o app abrir sem internet com a última versão baixada
+- icon-*.png, apple-touch-icon.png, favicon-32.png ... ícone laranja da COLAB
+- .nojekyll ............. necessário só no GitHub Pages
+
+Como a pessoa usa:
+- Abre o link no navegador, como um site normal, no celular ou no PC.
+- Android/PC (Chrome, Edge): aparece "Instalar". iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+- Depois abre pelo ícone, em tela cheia, sem barra do navegador.
+
+Códigos de acesso:
+- São os mesmos de codigos-ferramentas-pagas.txt e do código do grupo (COLAB-).
+- Este index.html não traz a regra que gera os códigos, só uma tabela de hashes de nov/2026 a dez/2028.
+- Antes de dez/2028, monte o app de novo para estender a tabela.
+- Ainda é uma barreira leve: quem entende de programação consegue passar. A trava de verdade é login por pessoa.
+
+Para atualizar depois que o site mudar:
+  python3 app-src/build_app.py Colab.html app
+e subir a pasta app de novo. Quem já instalou recebe a versão nova na próxima vez que abrir com internet.
