@@ -12,7 +12,22 @@
 <meta name="application-name" content="COLAB">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="colab-app-build" content="202612270004">
+<meta name="colab-app-build" content="202612272315">
+<meta name="description" content="Quanto cobrar pela peça, descubra o defeito da peça e como resolver, saiba quanto falta para seu filamento acabar. Conversor 3MF, fatiamento e erros de impressora, no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="COLAB">
+<meta property="og:title" content="COLAB · Ferramentas de impressão 3D">
+<meta property="og:description" content="Quanto cobrar pela peça, descubra o defeito da peça e como resolver, saiba quanto falta para seu filamento acabar. Conversor 3MF, fatiamento e erros de impressora, no navegador.">
+<meta property="og:url" content="https://colab3doficial.github.io/ferramentas/">
+<meta property="og:image" content="https://colab3doficial.github.io/ferramentas/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="COLAB, ferramentas de impressão 3D: calculadora, conversor 3MF, carretel, diagnóstico, fatiamento e erros">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="COLAB · Ferramentas de impressão 3D">
+<meta name="twitter:description" content="Quanto cobrar pela peça, descubra o defeito da peça e como resolver, saiba quanto falta para seu filamento acabar. Conversor 3MF, fatiamento e erros de impressora, no navegador.">
+<meta name="twitter:image" content="https://colab3doficial.github.io/ferramentas/capa.png">
 <script>
 // SHA-256 síncrono e pequeno (para conferir códigos sem guardar a regra que gera os códigos).
 function colabSha(str){const K=[1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298];
@@ -348,7 +363,7 @@ body.pg-diag #diagnostico .dg>.paidline,body.pg-diag #diagnostico .dg>.hometitle
     <em class="paid">Paga · R$ <span class="pUm">14,90</span>/mês</em>
     <svg viewBox="0 0 240 120" aria-hidden="true"><rect x="58" y="22" width="92" height="72" rx="12" fill="#2b2b2b"/><circle cx="104" cy="58" r="22" fill="#fff"/><circle cx="104" cy="58" r="13" fill="#ff6a2b"/><rect x="72" y="12" width="26" height="14" rx="4" fill="#2b2b2b"/><circle cx="178" cy="66" r="26" fill="none" stroke="#f7c331" stroke-width="8"/><path d="M196 86l22 22" stroke="#f7c331" stroke-width="10" stroke-linecap="round"/><path d="M168 66l7 7 13-14" fill="none" stroke="#36b37e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <b>Diagnóstico</b>
-    <p>Mande a foto da peça com defeito e veja a causa provável e o que ajustar, com um guia de 18 defeitos.</p>
+    <p>Guia de 18 defeitos com a causa provável e o que ajustar.</p><p class="dgaviso" style="margin:8px 0 0;font-size:14px;color:#ff8a50"><b>Atenção:</b> neste app a análise por foto não funciona.</p>
     <span>Abrir diagnóstico</span>
    </a>
    <a class="tile" href="#fatiamento">
@@ -367,7 +382,7 @@ body.pg-diag #diagnostico .dg>.paidline,body.pg-diag #diagnostico .dg>.hometitle
    </a>
   </div>
   <div class="buy">
-   <div><b>Comprar ferramentas pagas</b><p>Pegue só a que você precisa por R$ <span class="pUm">14,90</span> por mês, ou as três (Diagnóstico, Fatiamento e Erros da impressora) por R$ <span class="pTodas">39,90</span> por mês. Depois de pagar, mande o seu e-mail e o comprovante para a COLAB no grupo para receber o código do mês.</p></div>
+   <div><b>Comprar ferramentas pagas</b><p class="dgaviso" style="color:#ff8a50;margin:4px 0 6px"><b>Diagnóstico neste app:</b> só o guia de defeitos. A análise por foto funciona apenas na página dentro do Claude.</p><p>Pegue só a que você precisa por R$ <span class="pUm">14,90</span> por mês, ou as três (Diagnóstico, Fatiamento e Erros da impressora) por R$ <span class="pTodas">39,90</span> por mês. Depois de pagar, mande o seu e-mail e o comprovante para a COLAB no grupo para receber o código do mês.</p></div>
    <div class="buybtns">
     <a class="paybtn alt" href="https://mpago.la/2JNZfH9" target="_blank" rel="noopener">Diagnóstico</a>
     <a class="paybtn alt" href="https://mpago.la/27Vb56t" target="_blank" rel="noopener">Fatiamento</a>
@@ -431,7 +446,7 @@ body.pg-diag #diagnostico .dg>.paidline,body.pg-diag #diagnostico .dg>.hometitle
 <section id="diagnostico" aria-labelledby="dgPT">
  <div class="wrap dg">
   <p class="paidline">Ferramenta paga</p>
-  <h1 class="hometitle" id="dgPT">Diagnóstico por foto</h1>
+  <h1 class="hometitle" id="dgPT">Diagnóstico</h1><p class="dgaviso" style="margin:0 0 14px;padding:12px 14px;border:1px solid #ff6a2b;border-radius:12px;background:#1a0f0a;color:#f3f3f3"><b style="color:#ff8a50">Atenção, antes de comprar:</b> Neste app a análise por foto não funciona: ela só roda na página da COLAB dentro do Claude, com uma conta Claude. Aqui você usa o guia de 18 defeitos, com causa provável e o que ajustar.</p>
   <div class="paylock" data-tool="diag">
    <h2>Ferramenta paga</h2>
    <p>R$ <span class="pUm">14,90</span> por mês, ou todas as pagas por R$ <span class="pTodas">39,90</span> por mês. Depois de pagar, mande o seu e-mail e o comprovante para a COLAB no grupo e digite aqui o código que receber.</p>
