@@ -12,7 +12,7 @@
 <meta name="application-name" content="COLAB">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="colab-app-build" content="202612272315">
+<meta name="colab-app-build" content="202612280335">
 <meta name="description" content="Quanto cobrar pela peça, descubra o defeito da peça e como resolver, saiba quanto falta para seu filamento acabar. Conversor 3MF, fatiamento e erros de impressora, no navegador.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -904,7 +904,7 @@ const agora=mes(new Date());
 const validos=[agora,mes(new Date(),-1)];
 function unlock(){document.body.classList.remove('locked')}
 try{if(localStorage.getItem(ACK)===agora)unlock()}catch(e){}
-if(new Date()<new Date(2027,0,1))unlock();
+unlock(); // COLAB_LIVRE: grátis abertas sem código (pedido do livi, 28/12)
 if(document.body.classList.contains('locked'))setTimeout(()=>$('gateCode').focus(),50);
 $('gateF').addEventListener('submit',e=>{e.preventDefault();
  if(validos.some(m=>COLAB_OK('grupo',m,$('gateCode').value))){try{localStorage.setItem(ACK,agora)}catch(e){}unlock();$('gateErr').textContent=''}
@@ -2523,7 +2523,7 @@ document.querySelectorAll('.pUm').forEach(e=>e.textContent=PRECOS.um);
 document.querySelectorAll('.pTodas').forEach(e=>e.textContent=PRECOS.todas);
 const abrir=t=>document.body.classList.add('pg-'+t);
 ['diag','fatia','erros'].forEach(t=>{if(pliberado(t))abrir(t)});
-if(new Date()<new Date(2027,0,1))['diag','fatia','erros'].forEach(abrir);
+if(new Date()<new Date(2027,0,1))['diag','fatia','erros'].forEach(abrir); // COLAB_LIVRE: pagas abertas até 31/12/2026
 document.querySelectorAll('.paylock').forEach(box=>{const t=box.dataset.tool,f=box.querySelector('form'),er=box.querySelector('.plerr');
  f.addEventListener('submit',e=>{e.preventDefault();const k=pconf(t,f.querySelector('input').value);
   if(!k){er.textContent='Esse código não serve para esta ferramenta neste mês. Confira o código que você recebeu.';return}
